@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #FBF7F0;
+  --color-cream-warm: #F8F3EA;
+  --color-cream-skills: #FAF2E6;
+  --color-cream-contact: #FBF5E9;
+  --color-burgundy: #7D0A1E;
+  --color-burgundy-deep: #640717;
+  --color-crimson: #B41F27;
+  --color-blush: #EFC6C6;
+  --color-blush-hover: #E8B2B2;
+  --color-ink: #1E1918;
+  --color-ink-muted: #4E4340;
+  --color-editorial-dark: #0E0C0B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-burgundy);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* Soft sunlit window shadow overlay for the Skills section */
+.skills-window-light {
+  background:
+    linear-gradient(125deg, transparent 48%, rgba(226, 206, 185, 0.24) 48.5%, rgba(226, 206, 185, 0.24) 64%, transparent 64.5%),
+    linear-gradient(125deg, transparent 69%, rgba(226, 206, 185, 0.2) 69.5%, rgba(226, 206, 185, 0.2) 86%, transparent 86.5%),
+    radial-gradient(circle at 82% 28%, rgba(255, 250, 242, 0.85) 0%, rgba(250, 242, 230, 0) 58%);
+}
+
+/* Tapering editorial hairline rule matching the Skills & Contact designs */
+.editorial-taper-line {
+  height: 1.5px;
+  background: linear-gradient(90deg, #7D0A1E 0%, rgba(125, 10, 30, 0.72) 72%, rgba(125, 10, 30, 0) 100%);
+}
